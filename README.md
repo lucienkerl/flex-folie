@@ -55,3 +55,7 @@ LOXONE-Logo, Display und Status-LEDs werden nicht gedruckt.
 **Tinte:** Sie ist laut Praxisberichten wasserlöslich. Den Druck deshalb schützen: entweder klares Laminat über die bedruckte Klebefolie, oder nicht klebende Folie gespiegelt auf der Rückseite bedrucken und mit klarem Transferkleber aufkleben. Die Folie braucht eine Beschichtung für Tintenstrahldruck.
 
 **Schneiden:** Der blaue Laser schneidet klare Folie schlecht oder gar nicht. Dann nur drucken und mit Cutter und Lineal schneiden. Für eine Schnitthilfe die PDF auf Papier drucken und unterlegen.
+
+## Lizenz
+
+[MIT](LICENSE). Die Lizenz gilt für den Code dieser Erweiterung, nicht für Icons, Schriften und Marken von Loxone in den exportierten Dateien.
