@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Flex-Folie: PDF-Export für den Loxone Flex Configurator",
+  "short_name": "Flex-Folie",
+  "version": "1.2.0",
+  "description": "Exportiert Icons und Texte im Maßstab 1:1 als PDF, SVG oder PNG zum Bedrucken von Folie. Inoffiziell, nicht von Loxone.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://configurator.loxone.com/*"
+      ],
+      "js": [
+        "flex-folie.user.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
